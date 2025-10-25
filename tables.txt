@@ -1,0 +1,38 @@
+DB Tables
+
+Station
+- name
+- VGNCode
+- Latitude
+- Longitude
+- TransportTypes
+
+journey
+- journeyID
+- Line
+- Direction
+- DestinationText
+- OperatingDay
+- TransportType
+- VehicleID
+- utilization
+- cancelled
+- additional journey
+- route [stops]
+
+stop
+- stationVGNID
+- stopPoint
+- arrivalPlaned
+- arrivalActual
+- departurePlaned
+- departureActual
+- journey id
+- boarding
+- deboarding
+- extra stops
+- drive through
+
+
+
+

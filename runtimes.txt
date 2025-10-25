@@ -1,0 +1,41 @@
+PRE-OPTIMIZATION
+
+get journeys for bus
+--- getJourney ---
+--- 92.16087198257446 seconds ---
+------------------
+get journeys for tram
+--- getJourney ---
+--- 34.86778259277344 seconds ---
+------------------
+get journeys for ubahn
+--- getJourney ---
+--- 30.502272844314575 seconds ---
+------------------
+--- update Journey ---
+---   27.799508094787598 seconds   ---
+----------------------
+---     all     ---
+--- 185.34355998039246  seconds ---
+
+
+OPTIMIZING API REQUESTS
+
+get journeys for bus
+--- getJourney ---
+--- 15.126798391342163 seconds ---
+------------------
+get journeys for tram
+--- getJourney ---
+--- 5.426400184631348 seconds ---
+------------------
+get journeys for ubahn
+--- getJourney ---
+--- 3.93942928314209 seconds ---
+------------------
+--- update Journey ---
+---   23.508227825164795 seconds   ---
+----------------------
+---     all     ---
+--- 48.008920431137085  seconds ---
+----------------------
